@@ -1,0 +1,33 @@
+{
+  "name": "alpine-rush",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "test": "node --test tests/physics.test.js",
+    "test:browser": "node tests/play.mjs"
+  },
+  "keywords": [
+    "threejs",
+    "skiing",
+    "webgl",
+    "web-audio",
+    "browser-game"
+  ],
+  "author": "nutllwhy",
+  "description": "雪境速降 · Alpine Rush, a single-file first-person skiing game built with Three.js and Web Audio",
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "repository": "github:nutllwhy/alpine-rush",
+  "homepage": "https://nutllwhy.github.io/alpine-rush/",
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.0"
+  }
+}
